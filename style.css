@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Satisfy&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: blueviolet;
+    width: 100%;
+    height: auto;
+    background-image: url(bg-desktop.svg);
+    background-repeat: no-repeat;
+}.logo {
+    padding: 20px;
+}
+.main {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 30px;
+    font-size: 30px;
+    color: white;
+    font-family:  "Nata Sans", sans-serif;
+}
+button {
+    width: 250px;
+    height: 60px;
+    border-radius: 50px;
+    border: none;
+    font-size: 19px;
+    color: blueviolet;
+    font-family:  "Nata Sans", sans-serif;
+}
+.icons{
+    color: white;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: right;
+}
+.icon1 {
+    margin-right:20px ;
+    color: white;
+    border: 3px solid white;
+    height: 100%;
+    width: 50px;
+    border-radius: 50%;
+    font-size: 30px;
+    padding: 7px;
+}
+.icon2 {
+    margin-right:20px ;
+    color: white;
+    border: 3px solid white;
+    height: 100%;
+    width: 50px;
+    border-radius: 50%;
+    font-size: 30px;
+    padding: 7px;
+}
+.icon {
+    padding: 7px;
+    margin-right:80px ;
+    color: white;
+    border: 3px solid white;
+    height: 100%;
+    width: 50px;
+    border-radius: 50%;
+    font-size: 30px;
+}
+@media (max-width: 500px) {
+    body{
+        background-image: url(bg-mobile.svg);
+        background-repeat: no-repeat;
+    }
+    .logo {
+        width: 60%;
+    }
+    .main {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 17px;
+    }
+    img {
+        width: 100%;
+    }
+    button{
+        margin: 20px 20px 20px 60px;
+    }
+    .icons {
+        margin-top: 50px;
+        justify-content: center;
+    }
+    .icon {
+        margin: 0;
+    }
+}
